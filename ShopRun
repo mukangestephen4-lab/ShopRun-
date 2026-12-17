@@ -1,0 +1,57 @@
+ShopRun – Zambia
+
+ShopRun is an online shopping and delivery platform based in Lusaka, Zambia.
+
+Our mission is to make shopping easier by connecting customers, shops and delivery riders through one mobile application.
+
+Brand Identity
+
+- Name: ShopRun
+- Headquarters: Lusaka, Zambia
+- Colours: Red, White and Dark Blue
+- Currency: Zambian Kwacha (ZMW)
+
+Customer Features
+
+- Create an account and log in.
+- Browse shops and products.
+- Search for products.
+- Add products to cart.
+- Place orders.
+- Choose delivery locations.
+- Track deliveries.
+- Pay using cash or mobile money.
+
+Shop Owner Features
+
+- Register a shop.
+- Add products and prices.
+- Manage stock.
+- Receive customer orders.
+
+Delivery Rider Features
+
+- Register as a rider.
+- Accept delivery requests.
+- Update delivery status.
+- View earnings.
+
+Admin Dashboard
+
+- Manage customers.
+- Manage shops.
+- Manage riders.
+- Monitor orders.
+- Manage payments.
+- View business reports.
+
+Technology
+
+- React
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+
+Future Vision
+
+To become one of Zambia's leading online shopping and delivery platforms.
